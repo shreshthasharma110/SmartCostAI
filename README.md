@@ -10,13 +10,15 @@ SmartCost AI is a restaurant business intelligence platform and analytics dashbo
 
 ### 1. Restaurant Performance Dashboard
 
-![SmartCost AI Dashboard](screenshots/dashboard.png)
+![SmartCost AI Dashboard](<img width="1847" height="898" alt="image" src="https://github.com/user-attachments/assets/1842b692-8704-4410-95b0-c0aea0ba1030" />
+)
 
 The dashboard provides an overview of restaurant performance, including revenue, items sold, ingredient purchases, and recorded food wastage.
 
 ### 2. AI Business Intelligence Assistant
 
-![SmartCost AI Assistant Demo](screenshots/ai-assistant.png)
+![SmartCost AI Assistant Demo](<img width="1917" height="877" alt="image" src="https://github.com/user-attachments/assets/25b14661-27a7-4c66-acd8-9d838f8d3b4c" />
+)
 
 Ask questions in natural language and get data-driven answers from the LangChain-powered AI assistant.
 
