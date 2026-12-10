@@ -1,0 +1,28 @@
+
+ingredient_id,ingredient_name,unit,ingredient_category
+I001,Burger Bun,piece,Food
+I002,Vegetable Patty,piece,Food
+I003,Chicken Patty,piece,Food
+I004,Paneer,piece,Food
+I005,Cheese Slice,piece,Food
+I006,Lettuce,gram,Food
+I007,Tomato,gram,Food
+I008,Onion,gram,Food
+I009,Mayonnaise,gram,Food
+I010,Tomato Sauce,gram,Food
+I011,Pizza Base,piece,Food
+I012,Mozzarella Cheese,gram,Food
+I013,Chicken Topping,gram,Food
+I014,Potato,gram,Food
+I015,Peri Peri Seasoning,gram,Food
+I016,Milk,ml,Food
+I017,Chocolate Syrup,ml,Food
+I018,Coffee Powder,gram,Food
+I019,Tortilla Wrap,piece,Food
+I020,Cooking Oil,ml,Food
+I021,Burger Box,piece,Packaging
+I022,Pizza Box,piece,Packaging
+I023,Paper Cup,piece,Packaging
+I024,Cold Drink Lid,piece,Packaging
+I025,Paper Bag,piece,Packaging
+

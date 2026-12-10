@@ -1,0 +1,14 @@
+
+item_id,item_name,category,food_type,selling_price
+M001,Classic Veg Burger,Burger,Vegetarian,99
+M002,Paneer Burger,Burger,Vegetarian,139
+M003,Chicken Burger,Burger,Non-Vegetarian,159
+M004,Cheese Pizza,Pizza,Vegetarian,199
+M005,Chicken Pizza,Pizza,Non-Vegetarian,249
+M006,French Fries,Sides,Vegetarian,89
+M007,Peri Peri Fries,Sides,Vegetarian,109
+M008,Cold Coffee,Beverage,Vegetarian,99
+M009,Chocolate Shake,Beverage,Vegetarian,129
+M010,Chicken Wrap,Wrap,Non-Vegetarian,149
+
+

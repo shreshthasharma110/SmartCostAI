@@ -1,0 +1,6 @@
+outlet_id,wastage_records,estimated_wastage_cost,outlet_name,city
+QB001,307,5749.817590180447,QuickBite Delhi,Delhi
+QB002,304,5423.09711757553,QuickBite Gurugram,Gurugram
+QB003,292,4639.665709073223,QuickBite Noida,Noida
+QB004,295,6771.659059218889,QuickBite Mumbai,Mumbai
+QB005,319,4982.064091085213,QuickBite Chandigarh,Chandigarh
