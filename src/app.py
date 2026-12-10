@@ -1,5 +1,6 @@
 
 from pathlib import Path
+import os
 
 import streamlit as st
 import pandas as pd
@@ -110,7 +111,9 @@ def load_dashboard_data():
     )
 
     if sales["selling_price"].isna().any():
-        raise ValueError("Some sales have no matching menu price.")
+        raise ValueError(
+            "Some sales have no matching menu price."
+        )
 
     sales["revenue"] = (
         sales["quantity_sold"] * sales["selling_price"]
@@ -133,6 +136,7 @@ def load_dashboard_data():
 
 
 try:
+
     (
         outlets,
         sales,
@@ -143,6 +147,7 @@ try:
     ) = load_dashboard_data()
 
 except Exception as error:
+
     st.error(f"Unable to load project data: {error}")
     st.stop()
 
@@ -193,13 +198,36 @@ def get_sales_summary() -> str:
 @st.cache_resource
 def get_smartcost_agent():
 
+    # Load local .env file if it exists
     load_dotenv(PROJECT_FOLDER / ".env")
 
+    # First, check environment variables
+    api_key = os.getenv("GROQ_API_KEY")
+
+    # If not available, check Streamlit Cloud Secrets
+    if not api_key:
+
+        try:
+            api_key = st.secrets["GROQ_API_KEY"]
+
+        except (KeyError, FileNotFoundError):
+
+            st.error(
+                "Groq API key is missing. "
+                "Please configure GROQ_API_KEY in your "
+                ".env file or Streamlit Cloud Secrets."
+            )
+
+            st.stop()
+
+    # Initialize Groq model
     llm = ChatGroq(
         model="openai/gpt-oss-20b",
-        temperature=0
+        temperature=0,
+        api_key=api_key
     )
 
+    # Register LangChain tools
     tools = [
         get_outlets,
         get_sales_summary,
@@ -208,6 +236,7 @@ def get_smartcost_agent():
         get_inventory_reconciliation
     ]
 
+    # Create the AI agent
     return create_agent(
         model=llm,
         tools=tools,
@@ -328,6 +357,7 @@ def format_lakhs(value):
 
 
 def format_rupees(value):
+
     if value >= 100000:
         return format_lakhs(value)
 
@@ -830,3 +860,4 @@ st.caption(
     "Built using Python, Streamlit, Pandas, Plotly, "
     "LangChain and Groq."
 )
+
